@@ -4,7 +4,7 @@
 
 
 ### 1. Carga e Persistência de Dados
-* **Leitura:** Ler um arquivo texto/CSV extraído do Kaggle referente ao tema atribuído à equipe.
+* **Leitura:** Ler um arquivo texto/CSV extraído do Kaggle referente ao tema.
 * **Persistência:** Mapear os registros para uma estrutura C (`struct`) e gravá-los sequencialmente em um arquivo binário de dados.
 
 ### 2. Ordenação para Busca Binária de Referência
@@ -12,7 +12,7 @@
 * **Objetivo:** Garantir a execução correta da Busca Binária utilizada como parâmetro de comparação.
 
 ### 3. Construção da Estrutura de Índice
-* **Implementação:** Construir em memória primária (ou secundária, se aplicável) a Estrutura de Índice atribuída (Árvore ou Hash).
+* **Implementação:** Construir em memória primária (ou secundária, se aplicável) a Estrutura de Índice atribuída (Hash).
 * **Mapeamento:** O índice deve associar a chave de busca (ex: `id` ou campo específico) ao ponteiro/posição do registro no arquivo binário.
 
 ### 4. Bateria de Testes e Medição de Desempenho
