@@ -1,0 +1,27 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "C/C++: Executar Projeto Completo",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/programa.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}",
+            "environment": [],
+            "externalConsole": true,
+            "MIMode": "gdb",
+            "miDebuggerPath": "C:\\msys64\\ucrt64\\bin\\gdb.exe",
+            "setupCommands": [
+                {
+                    "description": "Habilitar impressão bonita para gdb",
+                    "text": "-enable-pretty-printing",
+                    "ignoreFile": true,
+                    "ignoreFailures": true
+                }
+            ],
+            "preLaunchTask": "Compilar (gcc)"
+        }
+    ]
+}
